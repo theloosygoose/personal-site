@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+html * {
+    font-family: "Fira Code";
+    font-optical-sizing: auto;
+}
+
+
+/* mobile - 3 columns */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
+/* desktop - 5 columns with 2 side margins */
+@media (min-width: 768px) {
+    .container {
+        grid-template-columns: 1fr repeat(3, 1fr) 1fr;
+        gap: 1.5rem;
+    }
+
+    .content {
+        grid-column: 2 / 5;
+    }
+}
